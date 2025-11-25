@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Credits</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    h2 {
+      color: #444;
+      margin-top: 20px;
+    }
+    ul {
+      list-style-type: none;
+      padding-left: 0;
+    }
+    li {
+      margin: 6px 0;
+    }
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 0.9em;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <h1>Project Credits</h1>
+
+  <h2>Development</h2>
+  <ul>
+    <li>Lead Developer: Shlok</li>
+    <li>Contributor: Copilot (Microsoft AI Companion)</li>
+  </ul>
+
+  <h2>Design & Assets</h2>
+  <ul>
+    <li>UI/UX: Custom HTML/CSS</li>
+    <li>Graphics: Open source tools</li>
+  </ul>
+
+  <h2>Documentation</h2>
+  <ul>
+    <li>Notes & Logs: Project Team</li>
+  </ul>
+
+  <h2>Special Thanks</h2>
+  <ul>
+    <li>Marc Smith (Founder of Mojeek)</li>
+    <li>Community testers and supporters</li>
+  </ul>
+
+  <footer>
+    © 2025 Beta Build. All rights reserved.
+  </footer>
+</body>
+</html>
